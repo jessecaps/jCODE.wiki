@@ -36,6 +36,6 @@ Some additional information of interest is provided below:
 
 * Transfering data with [Globus](Transferring_Data_with_Globus)
 
-### How to reference the code
+### Publications
 
-Publishing a paper with simulation results based on jCODE calls for correct reference to the code. Look it up [here](How_to_reference_the_code)!
+A list of publications using jCODE can be found [here](How_to_reference_the_code)!
