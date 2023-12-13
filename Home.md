@@ -38,4 +38,4 @@ Some additional information of interest is provided below:
 
 ### How to reference the code
 
-Publishing a paper with simulation results based on jCODE calls for correct reference to the code. Look it up [here](How to reference the code)!
+Publishing a paper with simulation results based on jCODE calls for correct reference to the code. Look it up [here](How_to_reference_the_code)!
