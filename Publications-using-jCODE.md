@@ -11,6 +11,7 @@ When referencing jCODE, please consider citing the following papers where releva
 * Buchta, D. A., Shallcross, G., & Capecelatro, J. (2019). Sound and turbulence modulation by particles in high-speed shear flows. *Journal of Fluid Mechanics*, **875**, 254-285.
 * Yao, Y., Shallcross, G. S., Ni, R., Kim, T., Mehta, M., Rabinovitch, J., & Capecelatro, J. (2020). The dynamics of inertial particles in under-expanded jets: A numerical study. In *AIAA Scitech 2020 Forum* (p. 1327).
 * Shallcross, G. S., Fox, R. O., & Capecelatro, J. (2020). A volume-filtered description of compressible particle-laden flows. *International Journal of Multiphase Flow*, **122**, 103138.
+* Patel, M., & Capecelatro, J. (2022). A high-order low-dissipation Euler–Lagrange method for compressible gas-particle flows. In *11th International Conference on Computational Fluid Dynamics* (pp. 1-14).
 * Khalloufi, M., & Capecelatro, J. (2023). Drag force of compressible flows past random arrays of spheres. *International Journal of Multiphase Flow*, **165**, 104496.
 * Osnes, A. N., Vartdal, M., Khalloufi, M., Capecelatro, J., & Balachandar, S. (2023). Comprehensive quasi-steady force correlations for compressible flow through random particle suspensions. *International Journal of Multiphase Flow*, **165**, 104485.
 
