@@ -8,7 +8,7 @@ The first step for most jCODE users and developers is [to install the code](Inst
 
 ### Using jCODE
 
-General advice and guidance on how to use jCODE is provided [here](running the code).
+General advice and guidance on how to use jCODE is provided [here](running_the_code).
 
 ### Sample Flow Library
 
@@ -30,13 +30,11 @@ Aspiring jCODE developers should read about [the fundamentals of its structure](
 
 Some additional information of interest is provided below:
 
-* Running on [Flux](Running_on_Flux)
-
 * Using [git](http://git-scm.com/book/en/Getting-Started)
 
 * [Linux](Linux_Tips) tips
 
-* Transfering data with [Globus](https://bitbucket.org/jcaps/jcode/wiki/Transferring_Data_with_Globus)
+* Transfering data with [Globus](Transferring_Data_with_Globus)
 
 ### How to reference the code
 
